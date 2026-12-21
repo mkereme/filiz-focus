@@ -1,4 +1,3 @@
-# Filiz – odak bahçesi
 
 Bilgisayar için bir odak zamanlayıcısı. Bir süre seçip fidan dikersin; odaklandıkça büyür ve ağaç olur. Bu pencereden izin süresinden uzun ayrılırsan fidan kurur. Yetişen ve kuruyan bütün fidanlar bahçende birikir.
 
