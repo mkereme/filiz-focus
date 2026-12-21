@@ -2,6 +2,10 @@
 
 Bilgisayar için bir odak zamanlayıcısı. Bir süre seçip fidan dikersin; odaklandıkça büyür ve ağaç olur. Bu pencereden izin süresinden uzun ayrılırsan fidan kurur. Yetişen ve kuruyan bütün fidanlar bahçende birikir.
 
+![Filiz: odak sırasında büyüyen kiraz fidanı, günlük istatistikler ve bahçe](docs/screenshot.png)
+
+*Ekran görüntüsündeki oturumlar örnek veridir.*
+
 ## Özellikler
 
 - 10–120 dakika arası süre (25 / 45 / 60 / 90 hazır seçenekler)
